@@ -67,3 +67,37 @@ The **SSD1306** is a widely used monochrome OLED display driver IC, commonly fou
 | Set Memory Addressing Mode | `20h` + data | 0x00 = horizontal, 0x01 = vertical, 0x02 = page |
 | Set Column Address | `21h` + start + end | Defines column range |
 | Set Page Address | `22h` + start + end | Defines page range |
+
+## Interfacing Steps
+
+The following steps are used -
+
+1. **Download the Library**  
+   - Visit: [ThingPulse SSD1306 GitHub](https://github.com/ThingPulse/esp8266-oled-ssd1306)  
+   - Click on **Code → Download ZIP**
+
+2. **Add to Arduino IDE**  
+   - Open Arduino IDE  
+   - Go to **Sketch → Include Library → Add .ZIP Library...**  
+   - Select the downloaded ZIP file
+
+3. **Connect the Board**  
+   If you're using the Hailege ESP32 OLED board, the display is pre-connected via I²C.  
+   Otherwise, use the following pins:
+
+   | **OLED Pin** | **ESP32 GPIO** |
+   |--------------|----------------|
+   | SDA          | GPIO 5         |
+   | SCL          | GPIO 4         |
+   | VCC          | 3.3V           |
+   | GND          | GND            |
+
+4. **Select Example Sketch**  
+   - After installation, go to **File → Examples → ESP8266 and ESP32 OLED driver for SSD1306 displays → HelloWorld**
+
+5. **Upload and Verify**  
+   - Select your ESP32 board from **Tools → Board**  
+   - Choose the correct **COM port**  
+   - Click **Upload** to flash the sketch
+
+---
