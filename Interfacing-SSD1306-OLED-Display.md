@@ -2,6 +2,8 @@
 
 The **Hailege ESP32 OLED Development Board** is a compact, beginner-friendly module that combines the powerful **ESP32-WROOM-32** microcontroller with a built-in **0.96" SSD1306 OLED display**. It is ideal for rapid prototyping, IoT development, and real-time data visualization using FreeRTOS.
 
+<img src="https://github.com/DevaharshaM/EspProjects/blob/inception/espOled.jpg" alt="ESP32-OLED" class="center">
+
 ---
 
 ### Key Features
